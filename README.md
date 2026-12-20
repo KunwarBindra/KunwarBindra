@@ -1,6 +1,6 @@
 # Hi there, I'm Kunwarjeet Singh Bindra
   
-Full-Stack Engineer · UC Irvine Alum<br/>
+Software Dev Engineer @ Amazon · UC Irvine Alum<br/>
 
 ---
 
